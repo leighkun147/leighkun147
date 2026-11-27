@@ -74,10 +74,6 @@ focus_areas:
 ### `0x04 // GITHUB TELEMETRY`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leighkun147&show_icons=true&count_private=true&bg_color=0D1117&border_color=1E293B&title_color=10B981&icon_color=06B6D4&text_color=CBD5E1&v=3" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leighkun147&layout=compact&bg_color=0D1117&border_color=1E293B&title_color=10B981&text_color=CBD5E1&v=3" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=leighkun147&background=0D1117&border=1E293B&stroke=1E293B&ring=10B981&fire=06B6D4&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=10B981&sideLabels=94A3B8&dates=64748B&v=3" alt="GitHub Streak" />
+  <img height="170" src="https://streak-stats.demolab.com?user=leighkun147&background=0D1117&border=1E293B&stroke=1E293B&ring=10B981&fire=06B6D4&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=10B981&sideLabels=94A3B8&dates=64748B&v=4" alt="GitHub Streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leighkun147&layout=compact&bg_color=0D1117&border_color=1E293B&title_color=10B981&text_color=CBD5E1&v=4" alt="Top Languages" />
 </p>
