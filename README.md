@@ -21,7 +21,7 @@ engineer:
     - "Software Engineering @ Samsun University"
     - "Principal Researcher @ TÜBİTAK 2209-A (Zero-Trust eBPF Kubernetes Networking)"
     - "Co-Founder @ Vector AI Laboratories PLC"
-    - "Founder & Instructor @ SYS Academy (Python Backend, Cloud APIs & Systems)"
+    - "Instructor @ SYS Academy (Python Backend, Cloud APIs & Systems)"
   philosophy: "Build from first principles—NIC-layer packet hooks, cgroups isolation, deterministic execution engines, and distributed AI runtimes."
 
 focus_areas:
