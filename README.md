@@ -14,7 +14,7 @@
 
 ```yaml
 engineer:
-  name: Leykun Hailemichael Hagos
+  name: Leykun Hailemichael Hagos 🇪🇹
   handle: leighkun147
   domain: Cloud Infrastructure • Linux Kernel Networking (eBPF/XDP/TC) • Autonomous Systems • Agentic AI
   roles:
